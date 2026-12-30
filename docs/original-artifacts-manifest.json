@@ -1,0 +1,26 @@
+{
+  "source_commit": "c6ab7b931bedf0d2c38f474fe41a6d64e7cef6f8",
+  "files": [
+    {
+      "path": "AnimalShelters (1).py",
+      "preserved_path": "archive/coursework/AnimalShelters (1).py",
+      "bytes": 1775,
+      "sha256": "9086e1c07108add02fa287deb4acee28d82edbf78352503a7a1981cccceab39e",
+      "git_blob": "177f040f56818fc9fbe9133eab4b1dff79e60f62"
+    },
+    {
+      "path": "ProjectTwoDashboard(1).ipynb",
+      "preserved_path": "archive/coursework/ProjectTwoDashboard(1).ipynb",
+      "bytes": 11684,
+      "sha256": "d7e88a7336b9a7e362b6e7662f13da46d0a9714f6e940219012f126662aa2013",
+      "git_blob": "9fd6a4a465693bb9749b55dfe9ea4b47937460d9"
+    },
+    {
+      "path": "README.md",
+      "preserved_path": "archive/coursework/README.md",
+      "bytes": 778,
+      "sha256": "ffc0dc6a5c37959a939b1147b934e66d17ec0e8506f444923abb9c750e237035",
+      "git_blob": "61556b62b96b1d8d6bd8c13311c7ed080cbf860e"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+[
+  {
+    "animal_id": "DEMO001",
+    "name": "Willow",
+    "animal_type": "Dog",
+    "breed": "Labrador Retriever Mix",
+    "sex_upon_outcome": "Intact Female",
+    "age_upon_outcome_in_weeks": 52,
+    "location_lat": 30.22,
+    "location_long": -97.79
+  },
+  {
+    "animal_id": "DEMO002",
+    "name": "Cedar",
+    "animal_type": "Dog",
+    "breed": "Newfoundland",
+    "sex_upon_outcome": "Intact Female",
+    "age_upon_outcome_in_weeks": 156,
+    "location_lat": 30.233,
+    "location_long": -97.773
+  },
+  {
+    "animal_id": "DEMO003",
+    "name": "Fern",
+    "animal_type": "Dog",
+    "breed": "Chesapeake Bay Retriever",
+    "sex_upon_outcome": "Intact Female",
+    "age_upon_outcome_in_weeks": 26,
+    "location_lat": 30.246,
+    "location_long": -97.756
+  },
+  {
+    "animal_id": "DEMO004",
+    "name": "River",
+    "animal_type": "Dog",
+    "breed": "Labrador Retriever Mix",
+    "sex_upon_outcome": "Spayed Female",
+    "age_upon_outcome_in_weeks": 80,
+    "location_lat": 30.259,
+    "location_long": -97.739
+  },
+  {
+    "animal_id": "DEMO005",
+    "name": "Pine",
+    "animal_type": "Dog",
+    "breed": "German Shepherd",
+    "sex_upon_outcome": "Intact Male",
+    "age_upon_outcome_in_weeks": 60,
+    "location_lat": 30.272,
+    "location_long": -97.79
+  },
+  {
+    "animal_id": "DEMO006",
+    "name": "Summit",
+    "animal_type": "Dog",
+    "breed": "Alaskan Malamute",
+    "sex_upon_outcome": "Intact Male",
+    "age_upon_outcome_in_weeks": 100,
+    "location_lat": 30.22,
+    "location_long": -97.773
+  },
+  {
+    "animal_id": "DEMO007",
+    "name": "Aspen",
+    "animal_type": "Dog",
+    "breed": "Siberian Husky",
+    "sex_upon_outcome": "Intact Male",
+    "age_upon_outcome_in_weeks": 156,
+    "location_lat": 30.233,
+    "location_long": -97.756
+  },
+  {
+    "animal_id": "DEMO008",
+    "name": "Ridge",
+    "animal_type": "Dog",
+    "breed": "Old English Sheepdog",
+    "sex_upon_outcome": "Intact Male",
+    "age_upon_outcome_in_weeks": 26,
+    "location_lat": 30.246,
+    "location_long": -97.739
+  },
+  {
+    "animal_id": "DEMO009",
+    "name": "Scout",
+    "animal_type": "Dog",
+    "breed": "Bloodhound",
+    "sex_upon_outcome": "Intact Male",
+    "age_upon_outcome_in_weeks": 20,
+    "location_lat": 30.259,
+    "location_long": -97.79
+  },
+  {
+    "animal_id": "DEMO010",
+    "name": "Echo",
+    "animal_type": "Dog",
+    "breed": "Doberman Pinscher",
+    "sex_upon_outcome": "Intact Male",
+    "age_upon_outcome_in_weeks": 250,
+    "location_lat": 30.272,
+    "location_long": -97.773
+  },
+  {
+    "animal_id": "DEMO011",
+    "name": "Flint",
+    "animal_type": "Dog",
+    "breed": "Golden Retriever",
+    "sex_upon_outcome": "Intact Male",
+    "age_upon_outcome_in_weeks": 300,
+    "location_lat": 30.22,
+    "location_long": -97.756
+  },
+  {
+    "animal_id": "DEMO012",
+    "name": "Moss",
+    "animal_type": "Dog",
+    "breed": "Rottweiler",
+    "sex_upon_outcome": "Intact Male",
+    "age_upon_outcome_in_weeks": 180,
+    "location_lat": 30.233,
+    "location_long": -97.739
+  },
+  {
+    "animal_id": "DEMO013",
+    "name": "Birch",
+    "animal_type": "Dog",
+    "breed": "German Shepherd",
+    "sex_upon_outcome": "Neutered Male",
+    "age_upon_outcome_in_weeks": 90,
+    "location_lat": 30.246,
+    "location_long": -97.79
+  },
+  {
+    "animal_id": "DEMO014",
+    "name": "Pebble",
+    "animal_type": "Cat",
+    "breed": "Domestic Shorthair Mix",
+    "sex_upon_outcome": "Spayed Female",
+    "age_upon_outcome_in_weeks": 30,
+    "location_lat": 30.259,
+    "location_long": -97.773
+  },
+  {
+    "animal_id": "DEMO015",
+    "name": "Reed",
+    "animal_type": "Dog",
+    "breed": "Labrador Retriever Mix",
+    "sex_upon_outcome": "Intact Female",
+    "age_upon_outcome_in_weeks": 25,
+    "location_lat": 30.272,
+    "location_long": -97.756
+  },
+  {
+    "animal_id": "DEMO016",
+    "name": "Harbor",
+    "animal_type": "Dog",
+    "breed": "Newfoundland",
+    "sex_upon_outcome": "Intact Female",
+    "age_upon_outcome_in_weeks": 157,
+    "location_lat": 30.22,
+    "location_long": -97.739
+  }
+]

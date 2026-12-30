@@ -1,0 +1,4 @@
+* text=auto eol=lf
+/archive/coursework/** -text -whitespace
+*.png binary
+*.docx binary

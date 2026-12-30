@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=80"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "rescue-candidate-dashboard"
+version = "1.0.0"
+description = "Coursework-derived animal shelter filtering dashboard with an explicit synthetic demo"
+requires-python = ">=3.11"
+dynamic = ["dependencies"]
+[project.scripts]
+rescue-dashboard = "rescue_dashboard.__main__:main"
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.in"]}
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.setuptools.package-data]
+rescue_dashboard = ["assets/*.css", "data/*.json"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]

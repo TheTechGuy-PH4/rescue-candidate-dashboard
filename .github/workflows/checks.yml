@@ -1,0 +1,46 @@
+name: Dashboard and MongoDB behavior
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    services:
+      mongodb:
+        image: mongo:8.0
+        ports: ['27017:27017']
+        options: >-
+          --health-cmd "mongosh --quiet --eval 'db.adminCommand({ping:1}).ok'"
+          --health-interval 5s --health-timeout 5s --health-retries 12
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Install locked dependencies and package
+        run: |
+          python -m pip install --require-hashes -r requirements-dev.txt
+          python -m pip install --no-deps -e .
+          python -m pip check
+      - name: Verify original files
+        run: python scripts/audit_originals.py
+      - name: Exercise filters, dashboard and real database CRUD
+        run: python -m pytest -q
+        env:
+          MONGODB_TEST_URI: mongodb://127.0.0.1:27017/
+      - name: Install browser
+        run: python -m playwright install --with-deps chromium
+      - name: Exercise the browser and capture real screens
+        run: python tests/browser_check.py
+        env:
+          CAPTURE_DOCS: '1'
+      - name: Preserve browser evidence
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: dashboard-browser-evidence
+          path: docs/screenshots/*.png
+          if-no-files-found: ignore
+          retention-days: 14

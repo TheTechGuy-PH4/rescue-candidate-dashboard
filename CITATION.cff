@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Identify both the undergraduate coursework and the later maintained edition when discussing this software."
+type: software
+title: "Rescue Candidate Explorer"
+authors:
+  - family-names: Hogan
+    given-names: Phillip
+version: 1.0.0
+date-released: 2026-12-30
+repository-code: "https://github.com/TheTechGuy-PH4/CS340"
+abstract: "A standalone Python dashboard for exploring animal-shelter records through explicit rescue-profile filters, breed counts and recorded coordinates."
