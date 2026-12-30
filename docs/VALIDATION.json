@@ -1,0 +1,18 @@
+{
+  "tested_commit": "4f6bd60fb82dae09dd5fcfe203ff2e569c59bfce",
+  "workflow_run_id": 52805006231,
+  "conclusion": "success",
+  "pytest": {
+    "passed": 26,
+    "failed": 0,
+    "skipped": 0,
+    "includes_real_mongodb_integration_cases": 4
+  },
+  "browser_workflow": "passed",
+  "mongo_server_version": "8.0.40",
+  "python_version": "3.12.16",
+  "original_files_verified": 3,
+  "screenshots": 2,
+  "scope": "Synthetic demo browser workflow and disposable database integration; original dataset absent.",
+  "warnings": "Dash DataTable deprecation and upstream pytest-plugin deprecation are visible; no warning-related test failure was suppressed."
+}

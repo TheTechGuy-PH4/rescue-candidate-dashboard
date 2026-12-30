@@ -1,0 +1,39 @@
+{
+  "tested_commit": "4f6bd60fb82dae09dd5fcfe203ff2e569c59bfce",
+  "workflow_run_id": 52805006231,
+  "artifact_id": 18262548031,
+  "artifact_sha256": "4028f4dd674cbad2cd176eefaddcd3dbeea6d06756f4e305799e631b7d292c46",
+  "browser": "Chromium 161.0.8219.4",
+  "images_altered": false,
+  "data": "16 synthetic records; no historical dataset",
+  "screenshots": [
+    {
+      "path": "docs/screenshots/dashboard-desktop.png",
+      "bytes": 190724,
+      "sha256": "84c4dd63b4bb7ca578d5fd44b85988a7fef2e32fb04a43db93c4cb8440e8e969",
+      "dimensions": [
+        1440,
+        1989
+      ],
+      "viewport": {
+        "width": 1440,
+        "height": 1050
+      },
+      "full_page": true
+    },
+    {
+      "path": "docs/screenshots/dashboard-mobile.png",
+      "bytes": 160592,
+      "sha256": "80d44322af0c4c31f46a61e278835dedec4496acd84903ca2aed528fd6c8bc63",
+      "dimensions": [
+        390,
+        2661
+      ],
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "full_page": true
+    }
+  ]
+}

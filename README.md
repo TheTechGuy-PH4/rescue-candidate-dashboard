@@ -4,6 +4,14 @@ A **Python, Dash and MongoDB dashboard** for exploring animal-shelter records: c
 
 The original notebook and CRUD module are preserved. The maintained application runs without Jupyter and defaults to **16 explicitly synthetic records**. The repository did not contain the original shelter dataset or referenced logo, so neither is reconstructed or presented as supplied evidence.
 
+## Preview
+
+![Synthetic-data desktop dashboard](docs/screenshots/dashboard-desktop.png)
+
+[Mobile screenshot](docs/screenshots/dashboard-mobile.png) · [Capture provenance](docs/SCREENSHOT_PROVENANCE.json) · [Passing CI run](https://github.com/TheTechGuy-PH4/CS340/actions/runs/52805006231)
+
+On narrow screens, the table scrolls horizontally within its panel so all source columns remain available.
+
 ## Run the synthetic demo
 
 Use Python 3.12; Python 3.11 or later is declared by the package.
