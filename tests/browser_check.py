@@ -28,10 +28,11 @@ def main():
             page.get_by_text('Mountain / wilderness',exact=True).click();expect(page.locator('#record-count')).to_have_text('4 animals in the current table filter')
             page.get_by_text('Disaster / tracking',exact=True).click();expect(page.locator('#record-count')).to_have_text('5 animals in the current table filter')
             page.get_by_text('All animals',exact=True).click();expect(page.locator('#record-count')).to_have_text('16 animals in the current table filter')
-            page.locator('#breeds .main-svg').first.wait_for()
+            page.wait_for_function("() => { const p = document.querySelector('#breeds .js-plotly-plot'); return p && p.data && p.data[0].x.reduce((a,b) => a+b,0) === 16; }")
+            page.locator('#coordinates .main-svg').first.wait_for()
             directory=ROOT/'docs/screenshots';directory.mkdir(parents=True,exist_ok=True)
             if os.getenv('CAPTURE_DOCS')=='1':page.screenshot(path=str(directory/'dashboard-desktop.png'),full_page=True)
-            filters=page.locator('#animals .dash-filter input')
+            filters=page.locator('#animals .dash-filter input:not([type=button])')
             filters.nth(1).fill('NoSuchAnimal');filters.nth(1).press('Enter')
             expect(page.locator('#record-count')).to_have_text('0 animals in the current table filter')
             expect(page.locator('#selection')).to_have_text('No animal selected.')
@@ -39,6 +40,7 @@ def main():
             expect(page.locator('#record-count')).to_have_text('16 animals in the current table filter')
             page.set_viewport_size({'width':390,'height':844});page.reload()
             expect(page.locator('#record-count')).to_have_text('16 animals in the current table filter')
+            page.locator('#coordinates .main-svg').first.wait_for()
             assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth'), 'Mobile page overflows horizontally'
             if os.getenv('CAPTURE_DOCS')=='1':page.screenshot(path=str(directory/'dashboard-mobile.png'),full_page=True)
             assert not errors,errors
